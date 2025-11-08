@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c252863d3264814b8c34a1c4a2e762d, type: 3}
+  m_Name: RollerGrabable_HandGrabCollection
+  m_EditorClassIdentifier: 
+  _interactablesData:
+  - poses:
+    - gripPose:
+        position: {x: 0.07227835, y: 0.034248114, z: -0.20502955}
+        rotation: {x: -0.60335237, y: -0.13736631, z: 0.73286027, w: -0.28286445}
+      handPose:
+        _handedness: 1
+        _fingersFreedom: 0200000002000000010000000100000000000000
+        _jointRotations:
+        - {x: 0.03315754, y: -0.36085582, z: 0.6583593, w: 0.65973204}
+        - {x: 0.20645984, y: 0.05149166, z: -0.08185918, w: 0.9736642}
+        - {x: 0.32226005, y: -0.030550662, z: 0.07047379, w: 0.94352996}
+        - {x: 0, y: 0, z: 0, w: 0.99999976}
+        - {x: 0.30740622, y: -0.0014381069, z: 0.040052738, w: 0.9507338}
+        - {x: 0.7269059, y: -0.013843056, z: -0.021504553, w: 0.6862602}
+        - {x: 0.5079062, y: 0.014067299, z: -0.016659696, w: 0.86113584}
+        - {x: 0, y: 0, z: 0, w: 0.99999976}
+        - {x: 0.3741289, y: 0.032455146, z: -0.018924115, w: 0.92661524}
+        - {x: 0.70991755, y: -0.0049127475, z: -0.012487033, w: 0.7041568}
+        - {x: 0.52485865, y: -0.022450687, z: -0.08848674, w: 0.84627956}
+        - {x: 0, y: 0, z: 0, w: 0.99999976}
+        - {x: 0.35247955, y: 0.06998341, z: -0.076084256, w: 0.93009204}
+        - {x: 0.68609077, y: -0.020825109, z: -0.041683104, w: 0.726022}
+        - {x: 0.51876915, y: -0.027452441, z: -0.028312659, w: 0.85400414}
+        - {x: 0.018311815, y: 0.14034283, z: -0.20703597, w: 0.9680415}
+        - {x: 0.26690948, y: 0.011101202, z: 0.07982495, w: 0.9603457}
+        - {x: 0.5436802, y: 0.014374774, z: -0.08020155, w: 0.8353281}
+        - {x: 0.46055147, y: -0.04330775, z: 0.0022343695, w: 0.88657314}
+      scale: 1.0000002
+    grabType: 3
+    handAlignment: 1
+    scoringModifier:
+      _positionRotationWeight: 0.8
+    pinchGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 1
+      _middleRequirement: 1
+      _ringRequirement: 0
+      _pinkyRequirement: 0
+      _unselectMode: 0
+    palmGrabRules:
+      _thumbRequirement: 1
+      _indexRequirement: 2
+      _middleRequirement: 2
+      _ringRequirement: 2
+      _pinkyRequirement: 1
+      _unselectMode: 0
